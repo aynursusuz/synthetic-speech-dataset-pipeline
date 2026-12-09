@@ -16,7 +16,6 @@ import logging
 from pathlib import Path
 from functools import partial
 
-import torch
 import torchaudio
 
 BASE_DIR = Path(__file__).parent.resolve()
